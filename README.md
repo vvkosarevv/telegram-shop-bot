@@ -6,7 +6,16 @@
 
 > Разработано с использованием AI-ассистента (Claude Code); архитектура, ревью и эксплуатация — автор.
 
-<!-- TODO-скриншоты: добавить 2–3 скриншота Mini App (каталог, корзина, выданный код) в docs/ и вставить сюда -->
+## Скриншоты
+
+<p>
+  <img src="docs/screenshots/01-catalog.png" width="220" alt="Каталог">
+  <img src="docs/screenshots/02-cart.png" width="220" alt="Корзина">
+  <img src="docs/screenshots/03-payment.png" width="220" alt="Mock-оплата">
+  <img src="docs/screenshots/04-order.png" width="220" alt="Заказ с выданными кодами">
+</p>
+
+Каталог → корзина → тестовая оплата (mock-провайдер) → заказ с выданными кодами. Все товары и коды вымышленные.
 
 ## Что умеет
 
